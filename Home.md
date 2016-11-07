@@ -1,0 +1,2 @@
+# Ant Colony System for Clustering
+based on Shelokar, P. S. ; Jayaraman, V. K. ; Kulkarni, B. D. (2004) An ant colony approach for clustering Analytica Chimica Acta, 509 (2). pp. 187-195. ISSN 0003-2670
